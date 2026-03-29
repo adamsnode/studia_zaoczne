@@ -1,0 +1,15 @@
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\bin\Debug\net10.0\PierwszyProgram.exe
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\bin\Debug\net10.0\PierwszyProgram.deps.json
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\bin\Debug\net10.0\PierwszyProgram.runtimeconfig.json
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\bin\Debug\net10.0\PierwszyProgram.dll
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\bin\Debug\net10.0\PierwszyProgram.pdb
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\obj\Debug\net10.0\PierwszyProgram.GeneratedMSBuildEditorConfig.editorconfig
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\obj\Debug\net10.0\PierwszyProgram.AssemblyInfoInputs.cache
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\obj\Debug\net10.0\PierwszyProgram.AssemblyInfo.cs
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\obj\Debug\net10.0\PierwszyProgram.csproj.CoreCompileInputs.cache
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\obj\Debug\net10.0\PierwszyProgram.sourcelink.json
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\obj\Debug\net10.0\PierwszyProgram.dll
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\obj\Debug\net10.0\refint\PierwszyProgram.dll
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\obj\Debug\net10.0\PierwszyProgram.pdb
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\obj\Debug\net10.0\PierwszyProgram.genruntimeconfig.cache
+E:\##STUDIA\Programowanie\Projekty\studia_zaoczne\PierwszyProgram\obj\Debug\net10.0\ref\PierwszyProgram.dll
